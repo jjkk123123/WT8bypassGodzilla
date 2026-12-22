@@ -1,0 +1,2 @@
+# WT8bypassGodzilla
+哥斯拉免杀webshell生成器，demo同WT8bypassBehinder,支持自定义key，密码等功能
